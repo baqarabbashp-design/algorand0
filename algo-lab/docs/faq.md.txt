@@ -1,0 +1,31 @@
+# ❓ FAQ - Frequently Asked Questions
+
+### 1. What is Algo Lab?
+Algo Lab is a GUI-based laboratory for experimenting with Algorand Testnet.  
+You can create accounts, claim test ALGOs, check balances, and create your own ASA tokens.
+
+---
+
+### 2. Does this work on Mainnet?
+No 🚫. Algo Lab is strictly for **Algorand Testnet**.  
+It is made for learning, experimenting, and development only.
+
+---
+
+### 3. Is it safe to use?
+Yes ✅, but always remember:  
+- Never share your mnemonic phrase.  
+- Treat it as if it were real money.
+
+---
+
+### 4. Do I need real ALGO to use this?
+No. You can claim free ALGOs from the **Testnet Faucet**.
+
+---
+
+### 5. Can I customize ASA creation?
+Yes. The app can be extended to allow:  
+- Setting decimals  
+- Configuring manager/reserve addresses  
+- Modifying freeze/clawback options

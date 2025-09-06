@@ -1,0 +1,36 @@
+# 📖 Usage Guide
+
+## 1️⃣ Create Account
+Click **Create Account** to generate a new Algorand Testnet account.  
+You will get:  
+- Address (public key)  
+- Mnemonic (private key backup)
+
+---
+
+## 2️⃣ Fund Account
+Click **Open Faucet**.  
+This opens the official Algorand Testnet Faucet where you can claim free ALGOs.
+
+---
+
+## 3️⃣ Check Balance
+Click **Check Balance** to instantly fetch the balance of your account.  
+Balance updates in real time from the Testnet node.
+
+---
+
+## 4️⃣ Create ASA (Algorand Standard Asset)
+Click **Create ASA** and provide:  
+- Asset Name (e.g., VIP Token)  
+- Unit Name (e.g., VIP)  
+- Total Supply (e.g., 1000)  
+
+Your ASA will be deployed on the Algorand Testnet.
+
+---
+
+⚠️ **Important Reminders**  
+- Always keep your **mnemonic phrase private**.  
+- This tool works on **Testnet only**, not on Mainnet.  
+- Never import these keys into wallets that manage real money.

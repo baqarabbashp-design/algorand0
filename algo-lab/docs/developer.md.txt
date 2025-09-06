@@ -1,0 +1,7 @@
+# 👨‍💻 Developer Guide
+
+This guide explains how to work with the Algo Lab codebase.
+
+---
+
+## 📂 Project Structure
